@@ -1,0 +1,288 @@
+{
+  "total": 2972,
+  "counts": {
+    "CPP": 423,
+    "CPC": 908,
+    "CC": 338,
+    "CF": 460,
+    "EST": 109,
+    "LIA": 17,
+    "JEC_P": 11,
+    "JEC_C": 20,
+    "LINDB": 86,
+    "LEF": 43,
+    "TAX": 57,
+    "CNJ": 11,
+    "NS": 489
+  },
+  "disciplinas": {
+    "Direito Processual Penal": 434,
+    "Direito Processual Civil": 928,
+    "Direito Civil": 424,
+    "Direito Constitucional": 460,
+    "Direito Administrativo": 126,
+    "Legislação Especial": 600
+  },
+  "revisao": [
+    [
+      "CPP",
+      "35",
+      "revogado/vetado sem conteúdo"
+    ],
+    [
+      "CPP",
+      "298",
+      "revogado/vetado sem conteúdo"
+    ],
+    [
+      "CC",
+      "194",
+      "revogado/vetado sem conteúdo"
+    ],
+    [
+      "CC",
+      "1776",
+      "revogado/vetado sem conteúdo"
+    ],
+    [
+      "LINDB",
+      "25",
+      "revogado/vetado sem conteúdo"
+    ],
+    [
+      "TAX",
+      "10",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "TAX",
+      "11",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "106",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "107",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "108",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "109",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "110",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1026A",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1054",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1055",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1056",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1057",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1058",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1059",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1060",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1061",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1062",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1063",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1064",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1065",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1066",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1067",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1068",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1069",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1070",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1071",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1072",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1073",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1074",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1075",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1076",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1077",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1078",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1079",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1080",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1081",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1082",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1083",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1084",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1085",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1086",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1087",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1088",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1089",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1090",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1091",
+      "revogado/suprimido/vetado ou sem texto material"
+    ],
+    [
+      "NS",
+      "1091A",
+      "revogado/suprimido/vetado ou sem texto material"
+    ]
+  ]
+}
